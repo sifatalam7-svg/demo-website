@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Shield | Secure VPN</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com');
+        body { font-family: 'Inter', sans-serif; background-color: #fcfcfc; }
+        .hero-img-box { background: url('https://images.unsplash.com') center/cover; min-height: 400px; border-radius: 30px; }
+        .feature-img-1 { background: url('https://images.unsplash.com') center/cover; height: 200px; border-radius: 20px; }
+        .feature-img-2 { background: url('https://images.unsplash.com') center/cover; height: 200px; border-radius: 20px; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <nav class="max-w-6xl mx-auto p-6 flex justify-between items-center">
+        <h1 class="text-2xl font-black text-indigo-600">SHIELD<span class="text-black">.</span></h1>
+        <a href="#buy" class="bg-black text-white px-6 py-2 rounded-full font-bold hover:bg-gray-800 transition">অফার দেখুন</a>
+    </nav>
+
+    <!-- Hero -->
+    <section class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+            <h2 class="text-6xl font-black leading-tight text-gray-900">গোপন রাখুন আপনার <span class="text-indigo-600">পরিচয়।</span></h2>
+            <p class="text-gray-600 text-lg mt-6 mb-8 leading-relaxed">পাবলিক ওয়াই-ফাই বা ঘরোয়া নেটওয়ার্ক—সবখানে পান হ্যাকার মুক্ত নিরাপত্তা। আমাদের ভিপিএন আপনার ডাটা রাখে সম্পূর্ণ এনক্রিপ্টেড।</p>
+            <a href="#buy" class="bg-indigo-600 text-white px-10 py-4 rounded-2xl font-bold text-xl hover:scale-105 transition shadow-lg inline-block">ডিসকাউন্ট ক্লেইম করুন</a>
+        </div>
+        <!-- Hero Image Box -->
+        <div class="hero-img-box shadow-2xl border-8 border-white"></div>
+    </section>
+
+    <!-- Features with Images -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+            <div class="bg-white p-8 rounded-3xl shadow-sm">
+                <div class="feature-img-1 mb-6"></div>
+                <h3 class="text-2xl font-bold mb-3 text-gray-800">মিলিটারি গ্রেড সিকিউরিটি</h3>
+                <p class="text-gray-500">আপনার সমস্ত ব্যক্তিগত তথ্য হ্যাকারদের নজর থেকে আড়ালে থাকবে ১০০% গ্যারান্টি সহ।</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-sm">
+                <div class="feature-img-2 mb-6"></div>
+                <h3 class="text-2xl font-bold mb-3 text-gray-800">সুপার ফাস্ট স্ট্রিমিং</h3>
+                <p class="text-gray-500">কোনো বাফারিং ছাড়াই ৪কে ভিডিও এবং গেম উপভোগ করুন আমাদের হাই-স্পিড সার্ভারে।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator Section -->
+    <section id="buy" class="max-w-4xl mx-auto py-24 px-6 text-center">
+        <div class="bg-indigo-600 p-12 rounded-[3rem] text-white shadow-2xl">
+            <h2 class="text-4xl font-black mb-10">আপনার সাশ্রয় দেখে নিন</h2>
+            <div class="flex flex-col md:flex-row gap-8 items-center justify-center">
+                <div class="text-left w-full md:w-auto">
+                    <label class="block text-indigo-200 text-sm font-bold mb-2 uppercase">প্ল্যান নির্বাচন করুন</label>
+                    <select id="calc" onchange="update()" class="w-full md:w-64 bg-indigo-700 border-none p-4 rounded-xl text-lg font-bold outline-none ring-2 ring-indigo-400">
+                        <option value="1">১ মাস ($১২.৯৯)</option>
+                        <option value="12">১ বছর ($৪.৯৯/মাস)</option>
+                        <option value="36" selected>৩ বছর ($২.০৯/মাস)</option>
+                    </select>
+                </div>
+                <div class="bg-white text-indigo-600 p-8 rounded-3xl min-w-[220px]">
+                    <p class="text-xs font-black uppercase text-indigo-400">মোট সেভিংস</p>
+                    <div id="saveText" class="text-6xl font-black mt-1">$৩৯২</div>
+                </div>
+            </div>
+            <a href="YOUR_LINK" class="mt-12 bg-black text-white px-12 py-5 rounded-full font-black text-2xl hover:scale-110 transition inline-block">অফারটি নিন 🚀</a>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-400 font-medium">
+        <p>&copy; 2026 SHIELD VPN - All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function update() {
+            const v = document.getElementById('calc').value;
+            const s = document.getElementById('saveText');
+            const d = { "1": "0", "12": "96", "36": "392" };
+            s.innerText = "$" + d[v];
+        }
+    </script>
+
+</body>
+</html>
